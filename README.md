@@ -1,4 +1,3 @@
-```md
 <h1 align="center">Hi 👋, I'm Krishan Gopal</h1>
 <h3 align="center">Software Developer | MERN Stack Developer | Data Science Student</h3>
 
@@ -57,4 +56,3 @@ Passionate about building scalable web applications, solving challenging problem
 <p align="center">
 <i>"Code. Learn. Build. Repeat."</i>
 </p>
-```
